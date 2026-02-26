@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.wrapper {
+  width: 100%;
+  position: relative;
+}
+.nav {
+  height: 10vh;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  padding-left: 10px;
+  padding-right: 10px;
+  display: flex;
+  align-items: center;
+ justify-content: space-between;
+  background-color: black;
+}
+.nav img{
+  height: 100%;
+  width: 120px;
+}
+.elements{
+display: flex;
+align-items: center;
+gap:15px;
+color: #fafafa;
+}
+.icons{
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fafafa;
+}
+.hero-section{
+  width: 100%;
+  margin-top: 10vh;
+}
+.backgroundvideo{
+  height: 75vh;
+  width: 100%;
+border-radius: 20px;
+object-fit: cover;
+overflow: hidden;
+position: relative;
+}
+::-webkit-scrollbar{
+  display: none;
+}
+.backgroundvideo video{
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+.video-overlay{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.666);
+  position: absolute;
+  padding-top: 160px;
+  padding-left: 10px;
+  line-height: 1.6;
+}
+.video-overlay p{
+  color: #fafafa;
+  font-size: 15px;
+  font-weight: lighter;
+}
+.video-overlay h1{
+  color: #fafafa;
+}
+.intro{
+  width: 50%;
+}
+.desp{
+  line-height: 1.4;
+  width: 50%;
+}
+.myself{
+  margin-bottom: 10px;
+}
+.myself span{
+  font-weight: bold;
+}
+.buttons{
+  border: none;
+  margin-top: 15px;
+  font-size: 20px;
+}
+.play{
+  width: 100px;
+  border-radius: 50px;
+  padding: 10px;
+  border: none;
+}
+.info{
+  width: 100px;
+  border-radius: 50px;
+  padding: 10px;
+  border: none;
+  background-color: rgba(128, 128, 128, 0.366);
+}
+.video-overlay h2{
+  color: #fafafa;
+  margin-top: 30px;
+}
+.down{
+  margin-top: 70px;
+}
+.heading{
+  width: 100%;
+  color: #fafafa;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+.videocontainer {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  padding-left: 10px;
+  overflow-x: auto;
+  margin-bottom: 25px; 
+}
+.actvideo{
+  width: 200px;
+  height: 150px;
+  margin-top: 10px;
+  
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+ .actvideo img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+ }
